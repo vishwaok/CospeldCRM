@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cospeld — One workspace for selling, billing, writing, planning and thinking</title>
+  <meta name="description" content="Cospeld is an offline-first SaaS ecosystem: Sales CRM, Billing GST billing, Docs office suite, whiteboard, tasks, Assistant companion and Admin admin.">
+  <meta name="theme-color" content="#160B30">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/landing.css">
+  <link rel="stylesheet" href="css/landing-brand.css">
+</head>
+<body class="lp">
+  <div class="lp-bg" aria-hidden="true"><i></i><i></i><i></i><div class="grid"></div></div>
+
+  <header class="lp-nav" id="nav">
+    <a class="lp-brand" href="#top"><span id="lg"></span><b>Cospeld</b></a>
+    <nav class="lp-links"><a href="#apps">Apps</a><a href="#tour">Product tour</a><a href="#muse">Assistant</a><a href="#driver">Drivers</a><a href="#admin">Admin</a><a href="#offline">Offline & security</a><a href="#download">Download</a></nav>
+    <div class="lp-actions"><a class="lp-btn ghost" href="driver.html"><i data-i="truck"></i> Driver login</a><a class="lp-btn ghost" href="app.html#/login">Sign in</a><a class="lp-btn primary" href="app.html">Meet your workspace <i data-i="arrow-right"></i></a><button class="lp-burger" id="burger" aria-label="Menu"><i data-i="menu"></i></button></div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="pill reveal"><span class="dot"></span> Ten apps · one calm workspace · works offline</div>
+      <h1 class="reveal">Everything your business runs on,<br><span class="grad">beautifully connected.</span></h1>
+      <p class="sub reveal">CRM, GST billing, a full office suite, a FigJam-style whiteboard, agile boards, an AI idea companion and an admin console — sharing one database that lives on your own computer.</p>
+      <div class="cta reveal"><a class="lp-btn primary lg" href="app.html">Meet your workspace <i data-i="arrow-right"></i></a><a class="lp-btn glass lg" href="#tour"><i data-i="play"></i> Product tour</a><a class="lp-btn glass lg" href="driver.html"><i data-i="truck"></i> Driver login</a></div>
+      <div class="hero-shot reveal" id="heroShot">
+        <div class="beam"></div>
+        <div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span>localhost:4321 · Cospeld</span></div><img data-shot="launcher" src="assets/shots/launcher-dark.jpg" alt="Cospeld app launcher" loading="eager"></div>
+        <div class="float f1"><span class="ap t-ledger" data-app="ledger"></span><div><b>INV-0007 paid</b><small>₹1,24,900 · CGST + SGST</small></div></div>
+        <div class="float f2"><span class="ap t-muse" data-app="muse"></span><div><b>Assistant suggests</b><small>3 invoices overdue — send reminders</small></div></div>
+        <div class="float f3"><span class="ap t-orbit" data-app="orbit"></span><div><b>Deal won 🎉</b><small>Sunrise Hospital · ₹18.5L</small></div></div>
+      </div>
+    </section>
+
+    <section class="strip">
+      <div><i data-i="wifi-off"></i><span>Works fully offline</span></div><div><i data-i="hard-drive"></i><span>Data in a hidden local folder</span></div><div><i data-i="percent"></i><span>CGST · SGST · IGST built in</span></div><div><i data-i="file-text"></i><span>Opens DOCX · XLSX · PPTX · PDF</span></div><div><i data-i="users"></i><span>Multi-user with admin monitoring</span></div><div><i data-i="smartphone"></i><span>Responsive on every screen</span></div>
+    </section>
+
+    <section class="sec" id="apps">
+      <div class="sec-h reveal"><span class="eyebrow">The ecosystem</span><h2>Seven apps. One login. Zero copy-paste.</h2><p>Each app is complete on its own — and smarter together. A won deal in Sales becomes an invoice in Billing, a task in Tasks, and an idea from Assistant.</p></div>
+      <div class="apps" id="appsGrid"></div>
+    </section>
+
+    <section class="sec" id="tour">
+      <div class="sec-h reveal"><span class="eyebrow">Product tour</span><h2>See every app in action</h2><p>Real screens from the running app. Pick an app to see how it works.</p></div>
+      <div class="tour reveal">
+        <div class="row-between"><div class="tour-tabs" id="tourTabs"></div><div class="shot-theme" id="shotTheme"><button data-th="light"><i data-i="sun"></i> Light</button><button data-th="dark" class="on"><i data-i="moon"></i> Dark</button></div></div>
+        <div class="tour-body">
+          <div class="tour-copy" id="tourCopy"></div>
+          <div class="tour-media"><div class="frame"><div class="frame-bar"><i></i><i></i><i></i><span id="tourUrl"></span></div><div class="media" id="tourMedia"></div></div><div class="tour-progress"><i id="tourBar"></i></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec split" id="muse">
+      <div class="reveal"><span class="eyebrow">Assistant · AI chat + Idea Studio</span><h2>Write anything. Get ideas from <span class="grad">your own data.</span></h2><p>Connect Claude, ChatGPT, Gemini or free offline Ollama and ask for emails, proposals, posts, translations, SOPs or code. The Idea Studio turns industry, profession, budget and goals into many scored ideas at once — and one click makes them tasks.</p>
+        <ul class="ticks"><li><i data-i="check"></i> Chat like you would with an AI assistant</li><li><i data-i="check"></i> Gentle pop-ups in every app — or silence them in one click</li><li><i data-i="check"></i> One-click actions: create tasks, notes, stickies, spreadsheets</li></ul>
+        <a class="lp-btn primary" href="app.html#/muse">Try Assistant <i data-i="arrow-right"></i></a></div>
+      <div class="chat-demo reveal" id="chatDemo"></div>
+    </section>
+
+    <section class="sec" id="connected">
+      <div class="sec-h reveal"><span class="eyebrow">Connected by design</span><h2>One database, many views</h2></div>
+      <div class="orbit-map reveal" id="orbitMap"></div>
+    </section>
+
+    <section class="sec split" id="driver">
+      <div class="reveal"><span class="eyebrow">Delivery · for delivery partners</span><h2>A driver app that <span class="grad">works like Ola.</span></h2><p>Drivers sign in on their phone, check in to start the shift, and receive jobs with a 60-second accept timer. Every job shows all its destinations on the map, a one-tap route through every stop, OTP and cash-on-delivery. Check-out closes the day in attendance.</p>
+        <ul class="ticks"><li><i data-i="check"></i> Check in / check out with location → attendance</li><li><i data-i="check"></i> Task list with multiple stops, numbered on the map</li><li><i data-i="check"></i> Live location to dispatch: free, busy or delivering</li><li><i data-i="check"></i> New drivers sign up; admin approves</li></ul>
+        <div class="row-btns"><a class="lp-btn primary" href="driver.html"><i data-i="truck"></i> Driver login</a><a class="lp-btn glass" href="driver.html">New driver? Sign up</a></div></div>
+      <div class="phones reveal"><img data-shot="driver" src="assets/shots/driver-dark.jpg" alt="Driver tasks"><img src="assets/shots/driver-map.jpg" alt="Driver map with stops"><img src="assets/shots/driver-att.jpg" alt="Driver attendance"></div>
+    </section>
+
+    <section class="sec split rev" id="admin">
+      <div class="reveal"><span class="eyebrow">Admin · admin</span><h2>See what your team is doing — and control what they can open.</h2><p>Create usernames and passwords for every person, choose which apps they get, buy seats, switch plans and toggle paid add-ons. A live activity monitor and a data explorer let the owner read every file, note and board in the workspace.</p>
+        <ul class="ticks"><li><i data-i="check"></i> Per-person app access & teams</li><li><i data-i="check"></i> Live activity log with export</li><li><i data-i="check"></i> Sign in as any user to see their view</li></ul></div>
+      <div class="frame reveal"><div class="frame-bar"><i></i><i></i><i></i><span>Admin · Overview</span></div><img data-shot="keystone" src="assets/shots/keystone-dark.jpg" alt="Admin overview" loading="lazy"></div>
+    </section>
+
+    <section class="sec" id="offline">
+      <div class="sec-h reveal"><span class="eyebrow">Offline & security</span><h2>Your data stays on your machine</h2></div>
+      <div class="cards3">
+        <div class="lp-card reveal"><i data-i="hard-drive"></i><h3>Hidden local database</h3><p>Every record autosaves as JSON in a hidden folder on your OS drive, with office files and PDFs stored alongside and 20 rolling backups.</p></div>
+        <div class="lp-card reveal"><i data-i="download"></i><h3>Export anything</h3><p>One JSON backup with all files and images embedded, a folder export you can import elsewhere, plus DOCX, XLSX, PPTX, PDF and CSV per document.</p></div>
+        <div class="lp-card reveal"><i data-i="zap"></i><h3>Built for heavy files</h3><p>Virtualised spreadsheets render only what is on screen, PDFs load page by page, and a lite mode turns off blur on older computers.</p></div>
+      </div>
+    </section>
+
+    <section class="sec" id="download">
+      <div class="sec-h reveal"><span class="eyebrow">Get Cospeld</span><h2>Start on the web today</h2><p>Desktop and mobile packages are on the roadmap. The web app runs on Windows, macOS and Linux right now.</p></div>
+      <div class="dl reveal">
+        <a class="dl-i on" href="app.html"><i data-i="globe"></i><b>Web app</b><span>Available now</span></a>
+        <div class="dl-i"><i data-i="monitor"></i><b>Windows (.exe)</b><span>Coming soon</span></div>
+        <div class="dl-i"><i data-i="smartphone"></i><b>Android (APK)</b><span>Coming soon</span></div>
+        <div class="dl-i"><i data-i="smartphone"></i><b>iOS</b><span>Coming soon</span></div>
+      </div>
+    </section>
+
+    <section class="final reveal"><h2>Ready to meet your workspace?</h2><p>Set up takes under a minute. Sample data included so you can explore every app.</p><a class="lp-btn primary lg" href="app.html">Meet your workspace <i data-i="arrow-right"></i></a></section>
+  </main>
+
+  <footer class="lp-foot"><div class="lp-brand"><span id="lg2"></span><b>Cospeld</b></div><p>Sales · Billing · Docs · Whiteboard · Tasks · Assistant · Admin</p><p class="muted">© <span id="yr"></span> Cospeld. Made for small businesses that want calm, connected tools.</p></footer>
+
+  <script src="js/icons.js"></script>
+  <script src="js/landing.js"></script>
+</body>
+</html>

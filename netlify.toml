@@ -1,0 +1,25 @@
+# Cospeld — static site for Netlify. Drag this folder onto app.netlify.com/drop, or set "Publish directory" to this folder.
+[build]
+  publish = "."
+
+# The app runs fully in the browser (data saved in the browser's IndexedDB).
+# /api/* is answered with 404 so the app knows there is no shared server.
+[[redirects]]
+  from = "/api/*"
+  to = "/404.html"
+  status = 404
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "no-cache"
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(self), geolocation=(self), microphone=(self)"

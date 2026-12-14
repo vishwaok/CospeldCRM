@@ -1,0 +1,107 @@
+/* Landing — Cospeld brand theme, matching the sign-in screen: deep violet canvas, violet → magenta → cyan glow,
+   soft white text, flat bordered cards. Font: Inter. Loaded after landing.css; delete this <link> to roll back. */
+:root {
+  --ink: #160B30; --ink-2: #1C1238; --card: rgba(255,255,255,.045); --card-2: rgba(255,255,255,.07);
+  --edge: rgba(255,255,255,.10); --edge-2: rgba(255,255,255,.18);
+  --tx: #EEEAF8; --tx-2: #CFC8E4; --tx-3: #A69DC2;
+  --vio: #5B3FD1; --vio-2: #8E7AEE; --lil: #8C74E8; --cy: #00CBF9; --mag: #F9004F;
+}
+body.lp { font-family: "Inter", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif !important; font-feature-settings: "cv11", "ss01"; background: var(--ink) !important; color: var(--tx) !important; line-height: 1.6; }
+
+/* the sign-in gradient, softened, fixed behind the page */
+.lp-bg { display: block !important; background:
+  radial-gradient(70% 55% at 0% 0%, rgba(140,116,232,.55) 0%, transparent 60%),
+  radial-gradient(55% 50% at 100% 100%, rgba(0,203,249,.30) 0%, transparent 60%),
+  radial-gradient(45% 40% at 85% 8%, rgba(249,0,79,.22) 0%, transparent 60%),
+  linear-gradient(180deg, #24104F 0%, #1A0C3A 45%, #160B30 100%) !important; }
+.lp-bg i { display: none !important; }
+.lp-bg .grid { display: block !important; position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 44px 44px; -webkit-mask-image: radial-gradient(circle at 30% 20%, #000, transparent 70%); mask-image: radial-gradient(circle at 30% 20%, #000, transparent 70%); }
+
+/* nav */
+.lp-nav { background: rgba(22,11,48,.55) !important; -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); border-bottom: 1px solid transparent !important; padding-block: 14px !important; }
+.lp-nav.scrolled { background: rgba(22,11,48,.88) !important; border-bottom-color: var(--edge) !important; }
+.lp-brand b { color: #fff !important; font-weight: 700; letter-spacing: -.02em; }
+.lp-links { gap: 2px !important; }
+.lp-links a { color: var(--tx-2) !important; font-size: 14px; font-weight: 500; padding: 8px 12px; border-radius: 8px; white-space: nowrap; }
+.lp-links a:hover { background: var(--card-2); color: #fff !important; }
+@media (max-width: 1240px) { .lp-links a[href="#offline"], .lp-links a[href="#admin"] { display: none; } }
+@media (max-width: 1000px) { .lp-nav.open .lp-links { background: #1C1238 !important; border: 1px solid var(--edge) !important; } .lp-nav.open .lp-links a { display: block !important; } }
+
+/* buttons — same as the sign-in page */
+.lp-btn { display: inline-flex !important; align-items: center; justify-content: center; gap: 8px; height: 42px; padding: 0 18px; border-radius: 8px !important; font-size: 14.5px; font-weight: 600; opacity: 1 !important; visibility: visible !important; transform: none; }
+.lp-btn.lg { height: 50px; padding: 0 24px; font-size: 15.5px; }
+.lp-btn.primary { background: var(--vio) !important; color: #fff !important; border: 1px solid var(--vio) !important; box-shadow: 0 10px 28px -10px rgba(91,63,209,.8) !important; }
+.lp-btn.primary:hover { background: #4A2FB3 !important; }
+.lp-btn.ghost, .lp-btn.glass { background: rgba(255,255,255,.06) !important; color: #fff !important; border: 1px solid var(--edge-2) !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+.lp-btn.ghost:hover, .lp-btn.glass:hover { background: rgba(255,255,255,.12) !important; }
+.lp-btn:focus-visible, .lp a:focus-visible, .lp button:focus-visible { outline: 2px solid var(--lil); outline-offset: 2px; }
+.lp-burger { color: #fff !important; background: var(--card-2) !important; border: 1px solid var(--edge-2) !important; border-radius: 8px; width: 42px; height: 42px; }
+.cta { gap: 12px !important; margin-top: 36px !important; }
+
+/* hero */
+.hero { padding-top: clamp(120px, 14vw, 170px) !important; }
+.pill { background: rgba(255,255,255,.07) !important; color: var(--tx-2) !important; border: 1px solid var(--edge-2) !important; font-weight: 500; }
+.pill .dot { background: var(--lil) !important; box-shadow: 0 0 0 4px rgba(140,116,232,.2) !important; }
+.hero h1 { color: #fff !important; font-weight: 700 !important; letter-spacing: -.035em !important; }
+.grad { background: linear-gradient(90deg, #D9A8FF 0%, #8C74E8 35%, #7FDBFF 100%) !important; -webkit-background-clip: text !important; background-clip: text !important; -webkit-text-fill-color: transparent !important; color: transparent !important; }
+.sub { color: var(--tx-2) !important; }
+.beam { background: linear-gradient(transparent, rgba(140,116,232,.7), transparent) !important; }
+.frame, .hero-shot .frame { background: #120A26 !important; border: 1px solid var(--edge-2) !important; border-radius: 14px !important; box-shadow: 0 40px 80px -30px rgba(0,0,0,.6), 0 0 0 6px rgba(255,255,255,.03) !important; }
+.frame-bar { background: rgba(255,255,255,.04) !important; border-bottom: 1px solid var(--edge) !important; } .frame-bar span { color: var(--tx-3) !important; font-family: inherit !important; }
+.float { background: rgba(28,18,56,.85) !important; color: var(--tx) !important; border: 1px solid var(--edge-2) !important; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border-radius: 12px !important; box-shadow: 0 20px 40px -16px rgba(0,0,0,.6) !important; }
+.float b { color: #fff !important; } .float small { color: var(--tx-3) !important; }
+.strip { background: transparent !important; color: var(--tx-3) !important; border-color: var(--edge) !important; }
+
+/* sections + cards (like the app tiles on the sign-in page) */
+.sec { padding-block: clamp(64px, 9vw, 110px) !important; }
+.eyebrow { color: var(--lil) !important; font-weight: 600; letter-spacing: .08em; }
+.sec h2, .final h2 { color: #fff !important; font-weight: 700 !important; letter-spacing: -.03em !important; }
+.sec p, .final p, .app p, .lp-card p { color: var(--tx-2) !important; }
+.app, .lp-card, .dl-i, .tour, .chat-demo, .tour-body { background: var(--card) !important; border: 1px solid var(--edge) !important; border-radius: 12px !important; box-shadow: none !important; color: var(--tx) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+.app::before { display: none !important; }
+.app:hover, .lp-card:hover { background: var(--card-2) !important; border-color: var(--edge-2) !important; transform: translateY(-2px); }
+.app h3, .lp-card h3, .tour-copy h3 { color: #fff !important; font-weight: 600 !important; }
+.app .cat, .tour-copy .cat { color: var(--tx-3) !important; }
+.app .go { color: var(--lil) !important; }
+.ticks, .ticks li { color: var(--tx-2) !important; }
+.lp-card > .ic { color: var(--lil) !important; background: rgba(140,116,232,.12) !important; border-radius: 10px; }
+.ap { border: 0 !important; color: #fff !important; }
+.ap.t-orbit { background: linear-gradient(140deg, #5B8CFF, #2F6BFF 60%, #1E40AF) !important; }
+.ap.t-ledger { background: linear-gradient(140deg, #2EE6B6, #00A884 60%, #047857) !important; }
+.ap.t-forma { background: linear-gradient(140deg, #FFB067, #F97316 60%, #C2410C) !important; }
+.ap.t-canvas { background: linear-gradient(140deg, #FF7CC8, #E0329A 60%, #9D174D) !important; }
+.ap.t-tempo { background: linear-gradient(140deg, #8C74E8, #5B3FD1 60%, #4C1D95) !important; }
+.ap.t-muse { background: linear-gradient(140deg, #FFD36E, #F5A524 60%, #B45309) !important; }
+.ap.t-keystone { background: linear-gradient(140deg, #64748B, #334155 60%, #1E293B) !important; }
+.ap.t-roster { background: linear-gradient(140deg, #5CC8FF, #0EA5E9 60%, #0369A1) !important; }
+.ap.t-dash { background: linear-gradient(140deg, #FF5C8A, #F9004F 60%, #9F0033) !important; }
+.ap.t-nimbus { background: linear-gradient(140deg, #5FE1F5, #00A3C7 60%, #0E6E86) !important; }
+.ap.t-counter { background: linear-gradient(140deg, #4ADE80, #16A34A 60%, #166534) !important; }
+.tour-tabs button { background: var(--card) !important; color: var(--tx-2) !important; border: 1px solid var(--edge) !important; border-radius: 10px !important; }
+.tour-tabs button:hover { background: var(--card-2) !important; }
+.tour-tabs button.on { background: rgba(91,63,209,.22) !important; color: #fff !important; border-color: var(--vio-2) !important; }
+.tour-progress { background: linear-gradient(90deg, var(--lil), var(--cy)) !important; }
+.shot-theme { background: var(--card) !important; border: 1px solid var(--edge) !important; } .shot-theme button { color: var(--tx-2) !important; } .shot-theme button.on { background: #fff !important; color: var(--ink) !important; }
+.phones img { border-color: #241645 !important; }
+.cm.u > div { background: var(--vio) !important; color: #fff !important; }
+.cm.a > div { background: var(--card-2) !important; color: var(--tx) !important; border: 1px solid var(--edge); }
+.om-core { background: linear-gradient(135deg, #8C74E8, #5B3FD1) !important; color: #fff !important; border: 0 !important; box-shadow: 0 20px 40px -16px rgba(91,63,209,.8) !important; }
+.om-node { background: var(--ink-2) !important; color: var(--tx) !important; border: 1px solid var(--edge) !important; }
+.om-node b { color: var(--tx-2) !important; font-weight: 600; }
+.om-lines line { stroke: rgba(140,116,232,.35) !important; }
+.dl-i { color: var(--tx-3) !important; } .dl-i b { color: #fff !important; }
+.dl-i.on { border-color: var(--vio-2) !important; background: rgba(91,63,209,.18) !important; color: #E3D4FF !important; }
+.final { background: radial-gradient(90% 120% at 0% 0%, rgba(140,116,232,.55), transparent 60%), radial-gradient(80% 120% at 100% 100%, rgba(0,203,249,.35), transparent 60%), #2A0E5E !important; border: 1px solid var(--edge-2) !important; border-radius: 20px !important; box-shadow: none !important; }
+.final h2, .final p { color: #fff !important; }
+.lp-foot { background: transparent !important; color: var(--tx-3) !important; border-top: 1px solid var(--edge) !important; }
+.lp-foot .lp-brand { color: #fff !important; } .lp-foot .muted { color: var(--tx-3) !important; }
+
+/* responsive + safety */
+.sec, .hero { padding-left: max(16px, env(safe-area-inset-left)) !important; padding-right: max(16px, env(safe-area-inset-right)) !important; }
+img, video { max-width: 100%; height: auto; }
+html, body.lp { overflow-x: hidden; }
+@media (max-width: 767px) { .lp-btn { height: 46px; } .cta { flex-direction: column; align-items: stretch; } .cta .lp-btn { width: 100%; } }
+@media (prefers-reduced-motion: reduce) { .app:hover, .lp-card:hover { transform: none; } }
+@media (max-width: 1000px) { .lp-actions .lp-btn.ghost { display: none !important; } }
+@media (max-width: 600px) { .lp-actions .lp-btn { display: none !important; } }
+@media (max-width: 1400px) { .lp-links a[href="#tour"], .lp-links a[href="#muse"] { display: none; } .lp-nav { gap: 12px !important; } }

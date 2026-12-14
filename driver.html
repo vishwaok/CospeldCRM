@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cospeld Driver</title>
+  <meta name="theme-color" content="#1f883d">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="driver.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('cos.theme')||'light'}catch(e){}</script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/ui.css">
+  <link rel="stylesheet" href="css/primer.css">
+  <link rel="stylesheet" href="css/driver.css">
+  <link rel="stylesheet" href="css/flat.css">
+  <link rel="stylesheet" href="css/driver-sl.css">
+</head>
+<body class="drv">
+  <div id="root"><div class="d-boot">Opening driver app…</div></div>
+  <div class="toasts" id="toasts"></div>
+  <script src="js/icons.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/kite.js"></script>
+  <script src="js/driver-app.js"></script>
+  <script>if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(function(){});</script>
+</body>
+</html>

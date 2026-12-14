@@ -1,0 +1,1 @@
+{ "name": "Cospeld", "short_name": "Cospeld", "start_url": "./app.html", "display": "standalone", "background_color": "#0A0612", "theme_color": "#5B3FD1", "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }] }

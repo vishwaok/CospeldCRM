@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cospeld Workspace</title>
+  <meta name="theme-color" content="#5B3FD1">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" media="print" onload="this.media='all'">
+  <script>try{document.documentElement.dataset.theme=localStorage.getItem('cos.theme')||'light'}catch(e){document.documentElement.dataset.theme='light'}</script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/ui.css">
+  <link rel="stylesheet" href="css/shell.css">
+  <link rel="stylesheet" href="css/apps.css">
+  <link rel="stylesheet" href="css/forma.css">
+  <link rel="stylesheet" href="css/canvas.css">
+  <link rel="stylesheet" href="css/primer.css">
+  <link rel="stylesheet" href="css/flat.css">
+</head>
+<body>
+  <div class="mesh" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div id="boot"><div class="bl"><svg class="logo-mark" width="56" height="56" viewBox="0 0 4393 4393"><defs><linearGradient id="bg0" x1="0" y1="0" x2="4393" y2="4393" gradientUnits="userSpaceOnUse"><stop stop-color="#8C74E8"/><stop offset="1" stop-color="#6E2BD9"/></linearGradient></defs><rect width="4393" height="4393" rx="900" fill="url(#bg0)"/><path d="M1298.93 2360.56L996.653 1841.95L3395.16 1165.35L2561.04 2140.49L1729.15 2285.54L2561.7 2435.05L3397.35 3413.35L1298.93 2360.56Z" fill="#fff" transform="translate(-35 -90)"/></svg><span>Opening your workspace…</span></div></div>
+  <div id="root"></div>
+  <div class="toasts" id="toasts"></div>
+
+  <script src="js/icons.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/orbit.js"></script>
+  <script src="js/ledger.js"></script>
+  <script src="js/vault.js"></script>
+  <script src="js/atlas.js"></script>
+  <script src="js/kite.js"></script>
+  <script src="js/postbox.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/forma.js"></script>
+  <script src="js/forma-doc.js"></script>
+  <script src="js/forma-sheet.js"></script>
+  <script src="js/forma-slides.js"></script>
+  <script src="js/forma-pdf.js"></script>
+  <script src="js/canvas.js"></script>
+  <script src="js/tempo.js"></script>
+  <script src="js/muse-engine.js"></script>
+  <script src="js/muse.js"></script>
+  <script src="js/muse-local.js"></script>
+  <script src="js/muse-ai.js"></script>
+  <script src="js/keystone.js"></script>
+  <script src="js/roster.js"></script>
+  <script src="js/dash.js"></script>
+  <script src="js/nimbus.js"></script>
+  <script src="js/counter.js"></script>
+  <script src="js/tables.js"></script>
+  <script>
+    if ('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('sw.js').catch(function(){});
+  </script>
+</body>
+</html>
